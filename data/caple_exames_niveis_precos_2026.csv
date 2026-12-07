@@ -1,0 +1,12 @@
+exame,nome,nivel_qecr,preco_eur,escala_aprovacao,componentes,duracao,fonte_id
+ACESSO,Certificado de Acesso ao Português,A1,60.00,55% - 100%,4,≅ 1 hora e 35 minutos (+ 1 intervalo de 15 min.),CAPLE_INSCRICAO
+CIPLE,Certificado Inicial de Português Língua Estrangeira,A2,95.00,55% - 100%,4,≅ 2 horas (+ 1 intervalo de 15 min.),CAPLE_INSCRICAO
+DEPLE,Diploma Elementar de Português Língua Estrangeira,B1,115.00,55% - 100%,4,≅ 2 horas e 30 minutos (+ 2 intervalos de 15 min. cada),CAPLE_INSCRICAO
+DIPLE,Diploma Intermédio de Português Língua Estrangeira,B2,135.00,55% - 100%,4,≅ 3 horas e 30 minutos (+ 2 intervalos de 15 min. cada),CAPLE_INSCRICAO
+DAPLE,Diploma Avançado de Português Língua Estrangeira,C1,155.00,55% - 100%,4,≅ 4 horas (+ 2 intervalos de 15 min. cada),CAPLE_INSCRICAO
+DUPLE,Diploma Universitário de Português Língua Estrangeira,C2,170.00,55% - 100%,4,≅ 4 horas e 50 minutos (+ 2 intervalos de 15 min. cada),CAPLE_INSCRICAO
+CIPLE-e,Certificado Inicial de Português Língua Estrangeira - versão escolar,A2,95.00,55% - 100%,4,≅ 2 horas,CAPLE_INSCRICAO
+DEPLE-e,Diploma Elementar de Português Língua Estrangeira - versão escolar,B1,115.00,55% - 100%,4,≅ 2 horas e 30 minutos,CAPLE_INSCRICAO
+DIPLE-e,Diploma Intermédio de Português Língua Estrangeira - versão escolar,B2,135.00,55% - 100%,4,≅ 3 horas e 30 minutos (+ 2 intervalos de 15 min. cada),CAPLE_INSCRICAO
+TEJO,Certificado de Competências em Português Língua Estrangeira,A1-B1,50.00,55% - 100%,4,≅ 1 hora e 10 minutos (+ 2 intervalos de 15 min.),CAPLE_INSCRICAO
+ACESSO-e,Certificado de Acesso ao Português - versão escolar,A1,60.00,55% - 100%,4,≅ 1 hora e 35 minutos,CAPLE_INSCRICAO

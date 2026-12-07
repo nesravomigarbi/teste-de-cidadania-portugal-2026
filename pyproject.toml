@@ -1,0 +1,41 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "teste-de-cidadania-portugal"
+version = "1.0.0"
+description = "Portuguese nationality statistics (INE acquisitions 2008-2025, Eurostat 1998-2024, Central Registry 1995-2024, IRN applications 2020-2025), CIPLE A2 exam data and the 2026 citizenship test rules as CSV."
+readme = "PACKAGE_README.md"
+license = "CC-BY-4.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Nesra Vomigarbi" }]
+maintainers = [{ name = "Nesra Vomigarbi" }]
+keywords = ["teste de cidadania", "teste de nacionalidade", "nacionalidade portuguesa", "cidadania portuguesa", "naturalizacao", "CIPLE", "Portugal", "naturalisation", "citizenship", "INE", "open data", "dataset"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Education",
+  "Intended Audience :: Science/Research",
+  "Natural Language :: Portuguese",
+  "Programming Language :: Python :: 3",
+  "Topic :: Education",
+  "Topic :: Sociology",
+  "Typing :: Typed",
+]
+requires-python = ">=3.9"
+dependencies = []
+
+[project.urls]
+Homepage = "https://teste-de-cidadania.com/"
+Repository = "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026"
+Documentation = "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026#readme"
+"Bug Tracker" = "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["src/teste_de_cidadania_portugal", "data/*.csv", "tests", "PACKAGE_README.md", "LICENSE", "CITATION.cff"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/teste_de_cidadania_portugal"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"data" = "teste_de_cidadania_portugal/data"

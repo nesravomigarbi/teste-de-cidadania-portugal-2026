@@ -1,0 +1,289 @@
+ano,tipo,codigo_ine,tipo_ine,nivel,aquisicoes,percentagem_do_total,fonte_id
+2008,total,T,Total,total,24556,100.0,INE_0008368
+2008,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2537,10.3,INE_0008368
+2008,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,4129,16.8,INE_0008368
+2008,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,11,0.0,INE_0008368
+2008,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,44,0.2,INE_0008368
+2008,naturalizacao,5,Por efeito da naturalização,tipo,17835,72.6,INE_0008368
+2008,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,13978,56.9,INE_0008368
+2008,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,2991,12.2,INE_0008368
+2008,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2008,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,815,3.3,INE_0008368
+2008,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,31,0.1,INE_0008368
+2008,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,20,0.1,INE_0008368
+2008,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2008,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2008,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2008,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2009,total,T,Total,total,26892,100.0,INE_0008368
+2009,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2719,10.1,INE_0008368
+2009,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,2792,10.4,INE_0008368
+2009,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,926,3.4,INE_0008368
+2009,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,54,0.2,INE_0008368
+2009,naturalizacao,5,Por efeito da naturalização,tipo,20401,75.9,INE_0008368
+2009,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,17399,64.7,INE_0008368
+2009,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1169,4.3,INE_0008368
+2009,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,7,0.0,INE_0008368
+2009,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,1689,6.3,INE_0008368
+2009,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,71,0.3,INE_0008368
+2009,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,66,0.2,INE_0008368
+2009,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2009,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2009,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2009,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2010,total,T,Total,total,23615,100.0,INE_0008368
+2010,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,3966,16.8,INE_0008368
+2010,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,3591,15.2,INE_0008368
+2010,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,967,4.1,INE_0008368
+2010,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,39,0.2,INE_0008368
+2010,naturalizacao,5,Por efeito da naturalização,tipo,15052,63.7,INE_0008368
+2010,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,13505,57.2,INE_0008368
+2010,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,838,3.5,INE_0008368
+2010,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,1,0.0,INE_0008368
+2010,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,596,2.5,INE_0008368
+2010,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,37,0.2,INE_0008368
+2010,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,75,0.3,INE_0008368
+2010,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2010,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2010,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2010,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2011,total,T,Total,total,25016,100.0,INE_0008368
+2011,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,3891,15.6,INE_0008368
+2011,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,4022,16.1,INE_0008368
+2011,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,780,3.1,INE_0008368
+2011,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,47,0.2,INE_0008368
+2011,naturalizacao,5,Por efeito da naturalização,tipo,16276,65.1,INE_0008368
+2011,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,14328,57.3,INE_0008368
+2011,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1202,4.8,INE_0008368
+2011,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2011,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,660,2.6,INE_0008368
+2011,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,37,0.1,INE_0008368
+2011,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,49,0.2,INE_0008368
+2011,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2011,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2011,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2011,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2012,total,T,Total,total,23722,100.0,INE_0008368
+2012,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2929,12.3,INE_0008368
+2012,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,3842,16.2,INE_0008368
+2012,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,613,2.6,INE_0008368
+2012,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,45,0.2,INE_0008368
+2012,naturalizacao,5,Por efeito da naturalização,tipo,16293,68.7,INE_0008368
+2012,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,13735,57.9,INE_0008368
+2012,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1703,7.2,INE_0008368
+2012,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2012,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,633,2.7,INE_0008368
+2012,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,55,0.2,INE_0008368
+2012,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,167,0.7,INE_0008368
+2012,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2012,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2012,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2012,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2013,total,T,Total,total,26430,100.0,INE_0008368
+2013,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2655,10.0,INE_0008368
+2013,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,4012,15.2,INE_0008368
+2013,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,552,2.1,INE_0008368
+2013,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,40,0.2,INE_0008368
+2013,naturalizacao,5,Por efeito da naturalização,tipo,19171,72.5,INE_0008368
+2013,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,16612,62.9,INE_0008368
+2013,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1602,6.1,INE_0008368
+2013,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2013,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,771,2.9,INE_0008368
+2013,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,55,0.2,INE_0008368
+2013,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,131,0.5,INE_0008368
+2013,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2013,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2013,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2013,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2014,total,T,Total,total,23305,100.0,INE_0008368
+2014,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,3204,13.7,INE_0008368
+2014,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,4262,18.3,INE_0008368
+2014,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,653,2.8,INE_0008368
+2014,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,51,0.2,INE_0008368
+2014,naturalizacao,5,Por efeito da naturalização,tipo,15135,64.9,INE_0008368
+2014,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,13142,56.4,INE_0008368
+2014,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,986,4.2,INE_0008368
+2014,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2014,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,827,3.5,INE_0008368
+2014,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,49,0.2,INE_0008368
+2014,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,131,0.6,INE_0008368
+2014,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2014,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2014,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2014,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2015,total,T,Total,total,22541,100.0,INE_0008368
+2015,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2437,10.8,INE_0008368
+2015,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,2743,12.2,INE_0008368
+2015,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,424,1.9,INE_0008368
+2015,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,49,0.2,INE_0008368
+2015,naturalizacao,5,Por efeito da naturalização,tipo,16888,74.9,INE_0008368
+2015,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,14662,65.0,INE_0008368
+2015,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1065,4.7,INE_0008368
+2015,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2015,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,985,4.4,INE_0008368
+2015,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,42,0.2,INE_0008368
+2015,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,134,0.6,INE_0008368
+2015,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,0,0.0,INE_0008368
+2015,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2015,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2015,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2016,total,T,Total,total,29351,100.0,INE_0008368
+2016,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,3180,10.8,INE_0008368
+2016,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,4519,15.4,INE_0008368
+2016,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,743,2.5,INE_0008368
+2016,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,41,0.1,INE_0008368
+2016,naturalizacao,5,Por efeito da naturalização,tipo,20868,71.1,INE_0008368
+2016,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,17041,58.1,INE_0008368
+2016,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1423,4.8,INE_0008368
+2016,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2016,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,1820,6.2,INE_0008368
+2016,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,20,0.1,INE_0008368
+2016,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,134,0.5,INE_0008368
+2016,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,430,1.5,INE_0008368
+2016,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2016,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2016,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2017,total,T,Total,total,23320,100.0,INE_0008368
+2017,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2262,9.7,INE_0008368
+2017,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,4672,20.0,INE_0008368
+2017,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,511,2.2,INE_0008368
+2017,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,51,0.2,INE_0008368
+2017,naturalizacao,5,Por efeito da naturalização,tipo,15824,67.9,INE_0008368
+2017,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,11796,50.6,INE_0008368
+2017,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,681,2.9,INE_0008368
+2017,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2017,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,1483,6.4,INE_0008368
+2017,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,27,0.1,INE_0008368
+2017,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,121,0.5,INE_0008368
+2017,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,1716,7.4,INE_0008368
+2017,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2017,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2017,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2018,total,T,Total,total,28856,100.0,INE_0008368
+2018,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2664,9.2,INE_0008368
+2018,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,5406,18.7,INE_0008368
+2018,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,446,1.5,INE_0008368
+2018,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,50,0.2,INE_0008368
+2018,naturalizacao,5,Por efeito da naturalização,tipo,20290,70.3,INE_0008368
+2018,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,14422,50.0,INE_0008368
+2018,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1112,3.9,INE_0008368
+2018,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,2,0.0,INE_0008368
+2018,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,1169,4.1,INE_0008368
+2018,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,20,0.1,INE_0008368
+2018,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,80,0.3,INE_0008368
+2018,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,3485,12.1,INE_0008368
+2018,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2018,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2018,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2019,total,T,Total,total,30478,100.0,INE_0008368
+2019,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,1937,6.4,INE_0008368
+2019,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,3320,10.9,INE_0008368
+2019,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,332,1.1,INE_0008368
+2019,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,66,0.2,INE_0008368
+2019,naturalizacao,5,Por efeito da naturalização,tipo,24823,81.4,INE_0008368
+2019,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,15937,52.3,INE_0008368
+2019,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1437,4.7,INE_0008368
+2019,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,1,0.0,INE_0008368
+2019,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,1487,4.9,INE_0008368
+2019,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,49,0.2,INE_0008368
+2019,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,158,0.5,INE_0008368
+2019,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,5754,18.9,INE_0008368
+2019,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2019,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2019,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2020,total,T,Total,total,59817,100.0,INE_0008368
+2020,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,3035,5.1,INE_0008368
+2020,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,10224,17.1,INE_0008368
+2020,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,897,1.5,INE_0008368
+2020,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,120,0.2,INE_0008368
+2020,naturalizacao,5,Por efeito da naturalização,tipo,45541,76.1,INE_0008368
+2020,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,22663,37.9,INE_0008368
+2020,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1267,2.1,INE_0008368
+2020,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2020,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,414,0.7,INE_0008368
+2020,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,88,0.1,INE_0008368
+2020,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,250,0.4,INE_0008368
+2020,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,20859,34.9,INE_0008368
+2020,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2020,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2020,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2021,total,T,Total,total,54537,100.0,INE_0008368
+2021,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,3318,6.1,INE_0008368
+2021,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,8650,15.9,INE_0008368
+2021,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,770,1.4,INE_0008368
+2021,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,114,0.2,INE_0008368
+2021,naturalizacao,5,Por efeito da naturalização,tipo,41685,76.4,INE_0008368
+2021,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,15071,27.6,INE_0008368
+2021,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,2051,3.8,INE_0008368
+2021,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2021,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,43,0.1,INE_0008368
+2021,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,27,0.0,INE_0008368
+2021,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,118,0.2,INE_0008368
+2021,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,24375,44.7,INE_0008368
+2021,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,0,0.0,INE_0008368
+2021,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2021,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2022,total,T,Total,total,46229,100.0,INE_0008368
+2022,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,4721,10.2,INE_0008368
+2022,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,9253,20.0,INE_0008368
+2022,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,613,1.3,INE_0008368
+2022,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,104,0.2,INE_0008368
+2022,naturalizacao,5,Por efeito da naturalização,tipo,31538,68.2,INE_0008368
+2022,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,11696,25.3,INE_0008368
+2022,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1626,3.5,INE_0008368
+2022,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2022,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,18,0.0,INE_0008368
+2022,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,8,0.0,INE_0008368
+2022,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,46,0.1,INE_0008368
+2022,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,18139,39.2,INE_0008368
+2022,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,5,0.0,INE_0008368
+2022,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,0,0.0,INE_0008368
+2022,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2023,total,T,Total,total,41393,100.0,INE_0008368
+2023,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,1816,4.4,INE_0008368
+2023,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,6394,15.4,INE_0008368
+2023,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,425,1.0,INE_0008368
+2023,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,125,0.3,INE_0008368
+2023,naturalizacao,5,Por efeito da naturalização,tipo,32633,78.8,INE_0008368
+2023,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,10934,26.4,INE_0008368
+2023,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1424,3.4,INE_0008368
+2023,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,0,0.0,INE_0008368
+2023,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,11,0.0,INE_0008368
+2023,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,28,0.1,INE_0008368
+2023,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,45,0.1,INE_0008368
+2023,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,19826,47.9,INE_0008368
+2023,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,17,0.0,INE_0008368
+2023,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,348,0.8,INE_0008368
+2023,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2024,total,T,Total,total,46840,100.0,INE_0008368
+2024,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,4342,9.3,INE_0008368
+2024,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,2633,5.6,INE_0008368
+2024,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,483,1.0,INE_0008368
+2024,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,103,0.2,INE_0008368
+2024,naturalizacao,5,Por efeito da naturalização,tipo,39279,83.9,INE_0008368
+2024,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,15267,32.6,INE_0008368
+2024,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1916,4.1,INE_0008368
+2024,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,4,0.0,INE_0008368
+2024,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,1,0.0,INE_0008368
+2024,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,20,0.0,INE_0008368
+2024,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,11,0.0,INE_0008368
+2024,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,21603,46.1,INE_0008368
+2024,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,24,0.1,INE_0008368
+2024,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,433,0.9,INE_0008368
+2024,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368
+2025,total,T,Total,total,25829,100.0,INE_0008368
+2025,filho_menor_de_quem_adquiriu,1,"Por efeito da vontade em caso de filho menor ou incapaz, cujo pai ou mãe tenha adquirido a nacionalidade portuguesa",tipo,2568,9.9,INE_0008368
+2025,casamento_uniao_facto,2,Em caso de casamento ou união de facto com cidadão português há mais de três anos,tipo,4036,15.6,INE_0008368
+2025,declaracao_apos_perda_incapacidade,3,Mediante declaração da vontade após perda da nacionalidade durante a incapacidade,tipo,411,1.6,INE_0008368
+2025,adocao_plena,4,Por efeito de adopção plena por cidadão português,tipo,221,0.9,INE_0008368
+2025,naturalizacao,5,Por efeito da naturalização,tipo,18593,72.0,INE_0008368
+2025,naturalizacao_residencia,51,Estrangeiro residente no território português há pelo menos seis anos,subtipo_naturalizacao,8166,31.6,INE_0008368
+2025,naturalizacao_menor_nascido_em_portugal,52,"Menor nascido no território português, filho de estrangeiro, desde que um dos progenitores resida legalmente em Portugal há pelo menos seis anos",subtipo_naturalizacao,1976,7.7,INE_0008368
+2025,naturalizacao_ex_nacional,53,Pessoa que tenha tido a nacionalidade portuguesa,subtipo_naturalizacao,2,0.0,INE_0008368
+2025,naturalizacao_descendente_de_portugues,54,Estrangeiro que seja descendente de nacional português,subtipo_naturalizacao,0,0.0,INE_0008368
+2025,naturalizacao_nascido_em_portugal_10_anos,55,"Estrangeiro nascido no território português, filho de estrangeiro, com permanência habitual em Portugal nos dez anos imediatamente anteriores ao pedido",subtipo_naturalizacao,23,0.1,INE_0008368
+2025,naturalizacao_casos_especiais,56,Casos especiais,subtipo_naturalizacao,7,0.0,INE_0008368
+2025,naturalizacao_sefarditas,57,Estrangeiros descendentes de judeus sefarditas portugueses,subtipo_naturalizacao,7906,30.6,INE_0008368
+2025,naturalizacao_menores_institucionalizados,58,Aquisição por naturalização de menores institucionalizados,subtipo_naturalizacao,16,0.1,INE_0008368
+2025,naturalizacao_ascendentes_de_portugues,59,Aquisição por naturalização de ascendentes de português originário,subtipo_naturalizacao,497,1.9,INE_0008368
+2025,naturalizacao_nascidos_ex_colonias,60,"Aquisição por naturalização a nascidos nas ex-colónias, residentes em Portugal, à data da independência e atualmente e seus filhos",subtipo_naturalizacao,0,0.0,INE_0008368

@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+title: "Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Portuguese Nationality 2008–2025, IRN Applications 2020–2025 and the 2026 Nationality Law Rules"
+authors:
+  - family-names: Vomigarbi
+    given-names: Nesra
+    affiliation: "Teste de Cidadania (teste-de-cidadania.com)"
+type: dataset
+version: 1.0.0
+date-released: "2026-12-07"
+license: CC-BY-4.0
+url: "https://teste-de-cidadania.com/"
+repository-code: "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026"
+keywords:
+  - teste de cidadania
+  - teste de nacionalidade
+  - nacionalidade portuguesa
+  - cidadania portuguesa
+  - naturalização
+  - Lei da Nacionalidade
+  - Lei Orgânica 1/2026
+  - CIPLE
+  - Portugal
+  - naturalisation
+  - citizenship test
+  - INE
+  - IRN
+  - open data

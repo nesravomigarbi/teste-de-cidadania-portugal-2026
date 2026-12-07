@@ -1,0 +1,63 @@
+{
+  "title": "Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Portuguese Nationality 2008–2025, IRN Applications 2020–2025 and the 2026 Nationality Law Rules",
+  "title_pt": "Teste de cidadania e nacionalidade portuguesa: aquisições da nacionalidade (INE 2008–2025), pedidos ao IRN 2020–2025 e regras da Lei da Nacionalidade de 2026",
+  "short_description": "Open dataset by Teste de Cidadania (https://teste-de-cidadania.com/): INE acquisitions of Portuguese nationality 2008–2025 by legal ground, sex and residence; Eurostat 1998–2024 and by former citizenship; Central Registry acts 1995–2024; IRN applications and backlog 2020–2025; CAPLE CIPLE (A2) exams; and the 2026 Nationality Law rules for the new citizenship test.",
+  "keywords": [
+    "teste de cidadania",
+    "teste de nacionalidade",
+    "nacionalidade portuguesa",
+    "cidadania portuguesa",
+    "naturalização",
+    "Lei da Nacionalidade",
+    "Lei Orgânica 1/2026",
+    "CIPLE",
+    "Portugal",
+    "naturalisation",
+    "citizenship test",
+    "INE",
+    "IRN",
+    "open data"
+  ],
+  "author": "Nesra Vomigarbi",
+  "publisher_brand": "Teste de Cidadania",
+  "website": "https://teste-de-cidadania.com/",
+  "website_en": "https://teste-de-cidadania.com/en/portugal-citizenship-test/",
+  "related_pages": [
+    "https://teste-de-cidadania.com/simulado/",
+    "https://teste-de-cidadania.com/como-funciona-o-teste/",
+    "https://teste-de-cidadania.com/quem-tem-de-fazer-o-teste/",
+    "https://teste-de-cidadania.com/quando-comeca-o-teste/",
+    "https://teste-de-cidadania.com/nova-lei-da-nacionalidade/",
+    "https://teste-de-cidadania.com/lei-da-nacionalidade/",
+    "https://teste-de-cidadania.com/nacionalidade-portuguesa/",
+    "https://teste-de-cidadania.com/ciple/",
+    "https://teste-de-cidadania.com/certificado-a2-nacionalidade/",
+    "https://teste-de-cidadania.com/en/portugal-citizenship-test/",
+    "https://teste-de-cidadania.com/en/portugal-citizenship-test/practice/"
+  ],
+  "license": "CC-BY-4.0",
+  "language": [
+    "pt",
+    "en"
+  ],
+  "version": "1.0.0",
+  "date_checked": "2026-12-07",
+  "temporal_coverage": "1995-01-01/2026-12-07",
+  "spatial_coverage": "Portugal (PT)",
+  "upload_type": "dataset",
+  "files": [
+    "ine_aquisicao_nacionalidade_por_tipo_2008_2025.csv",
+    "ine_aquisicao_nacionalidade_sexo_residencia_2008_2025.csv",
+    "eurostat_aquisicao_cidadania_portugal_1998_2024.csv",
+    "eurostat_aquisicao_cidadania_portugal_por_cidadania_anterior_2002_2024.csv",
+    "dgpj_registos_centrais_atos_nacionalidade_1995_2024.csv",
+    "irn_pedidos_decisoes_nacionalidade_2020_2025.csv",
+    "irn_composicao_pedidos_e_pendentes_2020_2025.csv",
+    "caple_exames_portugues_lingua_estrangeira_2020.csv",
+    "caple_exames_niveis_precos_2026.csv",
+    "regras_nacionalidade_teste.csv",
+    "fontes.csv"
+  ],
+  "repository": "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026",
+  "suggested_citation": "Vomigarbi, N. (2026). Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Portuguese Nationality 2008–2025, IRN Applications 2020–2025 and the 2026 Nationality Law Rules (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026"
+}

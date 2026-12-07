@@ -1,0 +1,11 @@
+periodo,indicador,fundamento,percentagem,fonte_id
+2020-2025-S1,composicao_novos_pedidos,Atribuição (artigo 1.º),64,IRN_NOTICIA_2026_07
+2020-2025-S1,composicao_novos_pedidos,Aquisição por naturalização (artigo 6.º),27,IRN_NOTICIA_2026_07
+2020-2025-S1,composicao_novos_pedidos,Aquisição por outros fundamentos,9,IRN_NOTICIA_2026_07
+2025-06-30,processos_em_analise,Naturalização de descendentes de judeus sefarditas portugueses,31,IRN_NOTICIA_2026_07
+2025-06-30,processos_em_analise,Naturalização por tempo de residência legal (pelo menos cinco anos),20,IRN_NOTICIA_2026_07
+2025-06-30,processos_em_analise,Atribuição a filhos de portugueses nascidos no estrangeiro,15,IRN_NOTICIA_2026_07
+2025-06-30,processos_em_analise,Aquisição por casamento ou união de facto com português,14,IRN_NOTICIA_2026_07
+2025-06-30,processos_em_analise,Atribuição a netos de portugueses nascidos no estrangeiro,12,IRN_NOTICIA_2026_07
+2025-06-30,processos_em_analise,Aquisição por filhos menores ou incapazes de quem adquiriu a nacionalidade,6,IRN_NOTICIA_2026_07
+2025-06-30,processos_em_analise,Outros fundamentos,2,IRN_NOTICIA_2026_07

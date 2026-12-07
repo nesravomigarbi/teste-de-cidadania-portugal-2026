@@ -1,0 +1,51 @@
+{
+  "name": "teste-de-cidadania-portugal",
+  "version": "1.0.0",
+  "description": "Portuguese nationality statistics (INE acquisitions 2008-2025, Eurostat 1998-2024, Central Registry 1995-2024, IRN applications 2020-2025), CIPLE A2 exam data and the 2026 citizenship test rules as CSV.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "src",
+    "types",
+    "data",
+    "LICENSE",
+    "CITATION.cff",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "teste-de-cidadania",
+    "nacionalidade",
+    "cidadania",
+    "portugal",
+    "naturalisation",
+    "citizenship",
+    "ine",
+    "ciple",
+    "open-data",
+    "dataset"
+  ],
+  "homepage": "https://teste-de-cidadania.com/",
+  "license": "CC-BY-4.0",
+  "author": "Nesra Vomigarbi",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026.git",
+    "directory": "packages/npm"
+  },
+  "bugs": {
+    "url": "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026/issues"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

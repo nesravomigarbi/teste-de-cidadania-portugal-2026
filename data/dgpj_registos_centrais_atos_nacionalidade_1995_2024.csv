@@ -1,0 +1,189 @@
+ano,tipo_ato,ato,numero_atos,nota,fonte_id
+1995,Assentos,Registos de nacionalidade - aquisição,7,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1995,Assentos,Registos de nacionalidade - atribuição,8,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1995,Assentos,Registos de nacionalidade - outros,9,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1995,Assentos,Registos de nacionalidade - perda,8,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1995,Processos e procedimentos,Processos de nacionalidade - aquisição,24,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1995,Processos e procedimentos,Processos de nacionalidade - atribuição,23,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1995,Processos e procedimentos,Processos de nacionalidade - outros,26,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1995,Processos e procedimentos,Processos de nacionalidade - perda,25,"valores de 1995 publicados assim pela DGPJ; parecem códigos de preenchimento, usar com cautela",DGPJ_REGISTOS_CENTRAIS
+1996,Assentos,Registos de nacionalidade - aquisição,2428,,DGPJ_REGISTOS_CENTRAIS
+1996,Assentos,Registos de nacionalidade - atribuição,1297,,DGPJ_REGISTOS_CENTRAIS
+1996,Assentos,Registos de nacionalidade - outros,8,,DGPJ_REGISTOS_CENTRAIS
+1996,Assentos,Registos de nacionalidade - perda,148,,DGPJ_REGISTOS_CENTRAIS
+1996,Processos e procedimentos,Processos de nacionalidade - aquisição,1979,,DGPJ_REGISTOS_CENTRAIS
+1996,Processos e procedimentos,Processos de nacionalidade - atribuição,2153,,DGPJ_REGISTOS_CENTRAIS
+1996,Processos e procedimentos,Processos de nacionalidade - outros,363,,DGPJ_REGISTOS_CENTRAIS
+1996,Processos e procedimentos,Processos de nacionalidade - perda,352,,DGPJ_REGISTOS_CENTRAIS
+1997,Assentos,Registos de nacionalidade - aquisição,3364,,DGPJ_REGISTOS_CENTRAIS
+1997,Assentos,Registos de nacionalidade - atribuição,1822,,DGPJ_REGISTOS_CENTRAIS
+1997,Assentos,Registos de nacionalidade - outros,7,,DGPJ_REGISTOS_CENTRAIS
+1997,Assentos,Registos de nacionalidade - perda,349,,DGPJ_REGISTOS_CENTRAIS
+1997,Processos e procedimentos,Processos de nacionalidade - aquisição,1881,,DGPJ_REGISTOS_CENTRAIS
+1997,Processos e procedimentos,Processos de nacionalidade - atribuição,1611,,DGPJ_REGISTOS_CENTRAIS
+1997,Processos e procedimentos,Processos de nacionalidade - outros,237,,DGPJ_REGISTOS_CENTRAIS
+1997,Processos e procedimentos,Processos de nacionalidade - perda,333,,DGPJ_REGISTOS_CENTRAIS
+1998,Assentos,Registos de nacionalidade - aquisição,1948,,DGPJ_REGISTOS_CENTRAIS
+1998,Assentos,Registos de nacionalidade - atribuição,1440,,DGPJ_REGISTOS_CENTRAIS
+1998,Assentos,Registos de nacionalidade - outros,7,,DGPJ_REGISTOS_CENTRAIS
+1998,Assentos,Registos de nacionalidade - perda,100,,DGPJ_REGISTOS_CENTRAIS
+1998,Processos e procedimentos,Processos de nacionalidade - aquisição,2371,,DGPJ_REGISTOS_CENTRAIS
+1998,Processos e procedimentos,Processos de nacionalidade - atribuição,1726,,DGPJ_REGISTOS_CENTRAIS
+1998,Processos e procedimentos,Processos de nacionalidade - outros,300,,DGPJ_REGISTOS_CENTRAIS
+1998,Processos e procedimentos,Processos de nacionalidade - perda,379,,DGPJ_REGISTOS_CENTRAIS
+1999,Assentos,Registos de nacionalidade - aquisição,2224,,DGPJ_REGISTOS_CENTRAIS
+1999,Assentos,Registos de nacionalidade - atribuição,986,,DGPJ_REGISTOS_CENTRAIS
+1999,Assentos,Registos de nacionalidade - perda,133,,DGPJ_REGISTOS_CENTRAIS
+1999,Processos e procedimentos,Processos de nacionalidade - aquisição,2980,,DGPJ_REGISTOS_CENTRAIS
+1999,Processos e procedimentos,Processos de nacionalidade - atribuição,1408,,DGPJ_REGISTOS_CENTRAIS
+1999,Processos e procedimentos,Processos de nacionalidade - outros,294,,DGPJ_REGISTOS_CENTRAIS
+1999,Processos e procedimentos,Processos de nacionalidade - perda,449,,DGPJ_REGISTOS_CENTRAIS
+2000,Assentos,Registos de nacionalidade - aquisição,2884,,DGPJ_REGISTOS_CENTRAIS
+2000,Assentos,Registos de nacionalidade - atribuição,1918,,DGPJ_REGISTOS_CENTRAIS
+2000,Assentos,Registos de nacionalidade - perda,127,,DGPJ_REGISTOS_CENTRAIS
+2000,Processos e procedimentos,Processos de nacionalidade - aquisição,3277,,DGPJ_REGISTOS_CENTRAIS
+2000,Processos e procedimentos,Processos de nacionalidade - atribuição,1633,,DGPJ_REGISTOS_CENTRAIS
+2000,Processos e procedimentos,Processos de nacionalidade - outros,477,,DGPJ_REGISTOS_CENTRAIS
+2000,Processos e procedimentos,Processos de nacionalidade - perda,476,,DGPJ_REGISTOS_CENTRAIS
+2001,Assentos,Registos de nacionalidade - aquisição,3631,,DGPJ_REGISTOS_CENTRAIS
+2001,Assentos,Registos de nacionalidade - atribuição,2023,,DGPJ_REGISTOS_CENTRAIS
+2001,Assentos,Registos de nacionalidade - outros,,valor confidencial ou não disponível («..» na fonte),DGPJ_REGISTOS_CENTRAIS
+2001,Assentos,Registos de nacionalidade - perda,364,,DGPJ_REGISTOS_CENTRAIS
+2001,Processos e procedimentos,Processos de nacionalidade - aquisição,3886,,DGPJ_REGISTOS_CENTRAIS
+2001,Processos e procedimentos,Processos de nacionalidade - atribuição,2186,,DGPJ_REGISTOS_CENTRAIS
+2001,Processos e procedimentos,Processos de nacionalidade - outros,482,,DGPJ_REGISTOS_CENTRAIS
+2001,Processos e procedimentos,Processos de nacionalidade - perda,206,,DGPJ_REGISTOS_CENTRAIS
+2002,Assentos,Registos de nacionalidade - aquisição,3736,,DGPJ_REGISTOS_CENTRAIS
+2002,Assentos,Registos de nacionalidade - atribuição,1868,,DGPJ_REGISTOS_CENTRAIS
+2002,Assentos,Registos de nacionalidade - outros,3,,DGPJ_REGISTOS_CENTRAIS
+2002,Assentos,Registos de nacionalidade - perda,240,,DGPJ_REGISTOS_CENTRAIS
+2002,Processos e procedimentos,Processos de nacionalidade - aquisição,3936,,DGPJ_REGISTOS_CENTRAIS
+2002,Processos e procedimentos,Processos de nacionalidade - atribuição,2269,,DGPJ_REGISTOS_CENTRAIS
+2002,Processos e procedimentos,Processos de nacionalidade - outros,290,,DGPJ_REGISTOS_CENTRAIS
+2002,Processos e procedimentos,Processos de nacionalidade - perda,355,,DGPJ_REGISTOS_CENTRAIS
+2003,Assentos,Registos de nacionalidade - aquisição,3645,,DGPJ_REGISTOS_CENTRAIS
+2003,Assentos,Registos de nacionalidade - atribuição,2664,,DGPJ_REGISTOS_CENTRAIS
+2003,Assentos,Registos de nacionalidade - outros,,valor confidencial ou não disponível («..» na fonte),DGPJ_REGISTOS_CENTRAIS
+2003,Assentos,Registos de nacionalidade - perda,209,,DGPJ_REGISTOS_CENTRAIS
+2003,Processos e procedimentos,Processos de nacionalidade - aquisição,4702,,DGPJ_REGISTOS_CENTRAIS
+2003,Processos e procedimentos,Processos de nacionalidade - atribuição,2998,,DGPJ_REGISTOS_CENTRAIS
+2003,Processos e procedimentos,Processos de nacionalidade - outros,417,,DGPJ_REGISTOS_CENTRAIS
+2003,Processos e procedimentos,Processos de nacionalidade - perda,328,,DGPJ_REGISTOS_CENTRAIS
+2004,Assentos,Registos de nacionalidade - aquisição,5669,,DGPJ_REGISTOS_CENTRAIS
+2004,Assentos,Registos de nacionalidade - atribuição,4057,,DGPJ_REGISTOS_CENTRAIS
+2004,Assentos,Registos de nacionalidade - outros,,valor confidencial ou não disponível («..» na fonte),DGPJ_REGISTOS_CENTRAIS
+2004,Assentos,Registos de nacionalidade - perda,191,,DGPJ_REGISTOS_CENTRAIS
+2004,Processos e procedimentos,Processos de nacionalidade - aquisição,5141,,DGPJ_REGISTOS_CENTRAIS
+2004,Processos e procedimentos,Processos de nacionalidade - atribuição,3582,,DGPJ_REGISTOS_CENTRAIS
+2004,Processos e procedimentos,Processos de nacionalidade - outros,330,,DGPJ_REGISTOS_CENTRAIS
+2004,Processos e procedimentos,Processos de nacionalidade - perda,269,,DGPJ_REGISTOS_CENTRAIS
+2005,Assentos,Registos de nacionalidade - aquisição,3131,,DGPJ_REGISTOS_CENTRAIS
+2005,Assentos,Registos de nacionalidade - atribuição,4413,,DGPJ_REGISTOS_CENTRAIS
+2005,Assentos,Registos de nacionalidade - outros,3,,DGPJ_REGISTOS_CENTRAIS
+2005,Assentos,Registos de nacionalidade - perda,129,,DGPJ_REGISTOS_CENTRAIS
+2005,Processos e procedimentos,Processos de nacionalidade - aquisição,4145,,DGPJ_REGISTOS_CENTRAIS
+2005,Processos e procedimentos,Processos de nacionalidade - atribuição,4171,,DGPJ_REGISTOS_CENTRAIS
+2005,Processos e procedimentos,Processos de nacionalidade - outros,208,,DGPJ_REGISTOS_CENTRAIS
+2005,Processos e procedimentos,Processos de nacionalidade - perda,352,,DGPJ_REGISTOS_CENTRAIS
+2006,Assentos,Registos de nacionalidade - aquisição,6095,,DGPJ_REGISTOS_CENTRAIS
+2006,Assentos,Registos de nacionalidade - atribuição,3638,,DGPJ_REGISTOS_CENTRAIS
+2006,Assentos,Registos de nacionalidade - outros,3,,DGPJ_REGISTOS_CENTRAIS
+2006,Assentos,Registos de nacionalidade - perda,228,,DGPJ_REGISTOS_CENTRAIS
+2006,Processos e procedimentos,Processos de nacionalidade - aquisição,7227,,DGPJ_REGISTOS_CENTRAIS
+2006,Processos e procedimentos,Processos de nacionalidade - atribuição,3462,,DGPJ_REGISTOS_CENTRAIS
+2006,Processos e procedimentos,Processos de nacionalidade - outros,187,,DGPJ_REGISTOS_CENTRAIS
+2006,Processos e procedimentos,Processos de nacionalidade - perda,370,,DGPJ_REGISTOS_CENTRAIS
+2007,Assentos,Registos de nacionalidade - aquisição,9832,,DGPJ_REGISTOS_CENTRAIS
+2007,Assentos,Registos de nacionalidade - atribuição,3222,,DGPJ_REGISTOS_CENTRAIS
+2007,Assentos,Registos de nacionalidade - outros,3,,DGPJ_REGISTOS_CENTRAIS
+2007,Assentos,Registos de nacionalidade - perda,339,,DGPJ_REGISTOS_CENTRAIS
+2007,Processos e procedimentos,Processos de nacionalidade - aquisição,29853,,DGPJ_REGISTOS_CENTRAIS
+2007,Processos e procedimentos,Processos de nacionalidade - atribuição,10030,,DGPJ_REGISTOS_CENTRAIS
+2007,Processos e procedimentos,Processos de nacionalidade - outros,274,,DGPJ_REGISTOS_CENTRAIS
+2007,Processos e procedimentos,Processos de nacionalidade - perda,447,,DGPJ_REGISTOS_CENTRAIS
+2008,Assentos,Registos de nacionalidade - aquisição,24247,,DGPJ_REGISTOS_CENTRAIS
+2008,Assentos,Registos de nacionalidade - atribuição,5336,,DGPJ_REGISTOS_CENTRAIS
+2008,Assentos,Registos de nacionalidade - perda,345,,DGPJ_REGISTOS_CENTRAIS
+2008,Processos e procedimentos,Processos de nacionalidade - aquisição,36640,,DGPJ_REGISTOS_CENTRAIS
+2008,Processos e procedimentos,Processos de nacionalidade - atribuição,8009,,DGPJ_REGISTOS_CENTRAIS
+2008,Processos e procedimentos,Processos de nacionalidade - outros,334,,DGPJ_REGISTOS_CENTRAIS
+2008,Processos e procedimentos,Processos de nacionalidade - perda,283,,DGPJ_REGISTOS_CENTRAIS
+2009,Assentos,Registos de nacionalidade - aquisição,27813,,DGPJ_REGISTOS_CENTRAIS
+2009,Assentos,Registos de nacionalidade - atribuição,7663,,DGPJ_REGISTOS_CENTRAIS
+2009,Assentos,Registos de nacionalidade - outros,7,,DGPJ_REGISTOS_CENTRAIS
+2009,Assentos,Registos de nacionalidade - perda,176,,DGPJ_REGISTOS_CENTRAIS
+2009,Processos e procedimentos,Processos de nacionalidade - aquisição,31961,,DGPJ_REGISTOS_CENTRAIS
+2009,Processos e procedimentos,Processos de nacionalidade - atribuição,9909,,DGPJ_REGISTOS_CENTRAIS
+2009,Processos e procedimentos,Processos de nacionalidade - perda,1027,,DGPJ_REGISTOS_CENTRAIS
+2010,Averbamentos,Averbamentos - aquisição nacionalidade,23781,,DGPJ_REGISTOS_CENTRAIS
+2010,Averbamentos,Averbamentos - atribuição nacionalidade,13475,,DGPJ_REGISTOS_CENTRAIS
+2010,Averbamentos,Averbamentos - perda nacionalidade,38,,DGPJ_REGISTOS_CENTRAIS
+2010,Processos e procedimentos,Processos de nacionalidade - perda,299,,DGPJ_REGISTOS_CENTRAIS
+2011,Averbamentos,Averbamentos - aquisição nacionalidade,25105,,DGPJ_REGISTOS_CENTRAIS
+2011,Averbamentos,Averbamentos - atribuição nacionalidade,20704,,DGPJ_REGISTOS_CENTRAIS
+2011,Averbamentos,Averbamentos - perda nacionalidade,79,,DGPJ_REGISTOS_CENTRAIS
+2011,Processos e procedimentos,Processos de nacionalidade - outros,206,,DGPJ_REGISTOS_CENTRAIS
+2011,Processos e procedimentos,Processos de nacionalidade - perda,80,,DGPJ_REGISTOS_CENTRAIS
+2012,Averbamentos,Averbamentos - aquisição nacionalidade,23749,,DGPJ_REGISTOS_CENTRAIS
+2012,Averbamentos,Averbamentos - atribuição nacionalidade,19490,,DGPJ_REGISTOS_CENTRAIS
+2012,Averbamentos,Averbamentos - outros nacionalidade,,valor confidencial ou não disponível («..» na fonte),DGPJ_REGISTOS_CENTRAIS
+2012,Averbamentos,Averbamentos - perda nacionalidade,62,,DGPJ_REGISTOS_CENTRAIS
+2012,Processos e procedimentos,Processos de nacionalidade - outros,28,,DGPJ_REGISTOS_CENTRAIS
+2012,Processos e procedimentos,Processos de nacionalidade - perda,62,,DGPJ_REGISTOS_CENTRAIS
+2013,Averbamentos,Averbamentos - aquisição nacionalidade,26310,,DGPJ_REGISTOS_CENTRAIS
+2013,Averbamentos,Averbamentos - atribuição nacionalidade,18984,,DGPJ_REGISTOS_CENTRAIS
+2013,Averbamentos,Averbamentos - perda nacionalidade,42,,DGPJ_REGISTOS_CENTRAIS
+2013,Processos e procedimentos,Processos de nacionalidade - outros,15,,DGPJ_REGISTOS_CENTRAIS
+2013,Processos e procedimentos,Processos de nacionalidade - perda,58,,DGPJ_REGISTOS_CENTRAIS
+2014,Averbamentos,Averbamentos - aquisição nacionalidade,23312,,DGPJ_REGISTOS_CENTRAIS
+2014,Averbamentos,Averbamentos - atribuição nacionalidade,18680,,DGPJ_REGISTOS_CENTRAIS
+2014,Averbamentos,Averbamentos - perda nacionalidade,77,,DGPJ_REGISTOS_CENTRAIS
+2014,Processos e procedimentos,Processos de nacionalidade - outros,5,,DGPJ_REGISTOS_CENTRAIS
+2014,Processos e procedimentos,Processos de nacionalidade - perda,94,,DGPJ_REGISTOS_CENTRAIS
+2015,Averbamentos,Averbamentos - aquisição nacionalidade,22547,,DGPJ_REGISTOS_CENTRAIS
+2015,Averbamentos,Averbamentos - atribuição nacionalidade,18372,,DGPJ_REGISTOS_CENTRAIS
+2015,Averbamentos,Averbamentos - perda nacionalidade,59,,DGPJ_REGISTOS_CENTRAIS
+2015,Processos e procedimentos,Processos de nacionalidade - outros,5,,DGPJ_REGISTOS_CENTRAIS
+2015,Processos e procedimentos,Processos de nacionalidade - perda,70,,DGPJ_REGISTOS_CENTRAIS
+2016,Averbamentos,Averbamentos - aquisição nacionalidade,29363,,DGPJ_REGISTOS_CENTRAIS
+2016,Averbamentos,Averbamentos - atribuição nacionalidade,21019,,DGPJ_REGISTOS_CENTRAIS
+2016,Averbamentos,Averbamentos - perda nacionalidade,69,,DGPJ_REGISTOS_CENTRAIS
+2016,Processos e procedimentos,Processos de nacionalidade - outros,8,,DGPJ_REGISTOS_CENTRAIS
+2016,Processos e procedimentos,Processos de nacionalidade - perda,54,,DGPJ_REGISTOS_CENTRAIS
+2017,Averbamentos,Averbamentos - aquisição nacionalidade,23305,,DGPJ_REGISTOS_CENTRAIS
+2017,Averbamentos,Averbamentos - atribuição nacionalidade,23480,,DGPJ_REGISTOS_CENTRAIS
+2017,Averbamentos,Averbamentos - perda nacionalidade,59,,DGPJ_REGISTOS_CENTRAIS
+2017,Processos e procedimentos,Processos de nacionalidade - outros,10,,DGPJ_REGISTOS_CENTRAIS
+2017,Processos e procedimentos,Processos de nacionalidade - perda,65,,DGPJ_REGISTOS_CENTRAIS
+2018,Averbamentos,Averbamentos - aquisição nacionalidade,28738,,DGPJ_REGISTOS_CENTRAIS
+2018,Averbamentos,Averbamentos - atribuição nacionalidade,38867,,DGPJ_REGISTOS_CENTRAIS
+2018,Averbamentos,Averbamentos - perda nacionalidade,32,,DGPJ_REGISTOS_CENTRAIS
+2018,Processos e procedimentos,Processos de nacionalidade - outros,9,,DGPJ_REGISTOS_CENTRAIS
+2018,Processos e procedimentos,Processos de nacionalidade - perda,88,,DGPJ_REGISTOS_CENTRAIS
+2019,Averbamentos,Averbamentos - aquisição nacionalidade,30481,,DGPJ_REGISTOS_CENTRAIS
+2019,Averbamentos,Averbamentos - atribuição nacionalidade,37246,,DGPJ_REGISTOS_CENTRAIS
+2019,Averbamentos,Averbamentos - perda nacionalidade,89,,DGPJ_REGISTOS_CENTRAIS
+2019,Processos e procedimentos,Processos de nacionalidade - outros,3,,DGPJ_REGISTOS_CENTRAIS
+2019,Processos e procedimentos,Processos de nacionalidade - perda,66,,DGPJ_REGISTOS_CENTRAIS
+2020,Averbamentos,Averbamentos - aquisição nacionalidade,59817,,DGPJ_REGISTOS_CENTRAIS
+2020,Averbamentos,Averbamentos - atribuição nacionalidade,44181,,DGPJ_REGISTOS_CENTRAIS
+2020,Averbamentos,Averbamentos - perda nacionalidade,47,,DGPJ_REGISTOS_CENTRAIS
+2020,Processos e procedimentos,Processos de nacionalidade - outros,,valor confidencial ou não disponível («..» na fonte),DGPJ_REGISTOS_CENTRAIS
+2020,Processos e procedimentos,Processos de nacionalidade - perda,50,,DGPJ_REGISTOS_CENTRAIS
+2021,Averbamentos,Averbamentos - aquisição nacionalidade,54537,,DGPJ_REGISTOS_CENTRAIS
+2021,Averbamentos,Averbamentos - atribuição nacionalidade,38139,,DGPJ_REGISTOS_CENTRAIS
+2021,Averbamentos,Averbamentos - perda nacionalidade,57,,DGPJ_REGISTOS_CENTRAIS
+2021,Processos e procedimentos,Processos de nacionalidade - perda,78,,DGPJ_REGISTOS_CENTRAIS
+2022,Averbamentos,Averbamentos - aquisição nacionalidade,46229,,DGPJ_REGISTOS_CENTRAIS
+2022,Averbamentos,Averbamentos - atribuição nacionalidade,40967,,DGPJ_REGISTOS_CENTRAIS
+2022,Averbamentos,Averbamentos - perda nacionalidade,64,,DGPJ_REGISTOS_CENTRAIS
+2022,Processos e procedimentos,Processos de nacionalidade - perda,74,,DGPJ_REGISTOS_CENTRAIS
+2023,Averbamentos,Averbamentos - aquisição nacionalidade,41395,,DGPJ_REGISTOS_CENTRAIS
+2023,Averbamentos,Averbamentos - atribuição nacionalidade,34307,,DGPJ_REGISTOS_CENTRAIS
+2023,Averbamentos,Averbamentos - perda nacionalidade,73,,DGPJ_REGISTOS_CENTRAIS
+2023,Processos e procedimentos,Processos de nacionalidade - outros,,valor confidencial ou não disponível («..» na fonte),DGPJ_REGISTOS_CENTRAIS
+2023,Processos e procedimentos,Processos de nacionalidade - perda,77,,DGPJ_REGISTOS_CENTRAIS
+2024,Averbamentos,Averbamentos - aquisição nacionalidade,46840,,DGPJ_REGISTOS_CENTRAIS
+2024,Averbamentos,Averbamentos - atribuição nacionalidade,41556,,DGPJ_REGISTOS_CENTRAIS
+2024,Averbamentos,Averbamentos - perda nacionalidade,84,,DGPJ_REGISTOS_CENTRAIS
+2024,Processos e procedimentos,Processos de nacionalidade - perda,100,,DGPJ_REGISTOS_CENTRAIS

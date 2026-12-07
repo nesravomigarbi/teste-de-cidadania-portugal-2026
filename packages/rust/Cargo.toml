@@ -1,0 +1,16 @@
+[package]
+name = "teste-de-cidadania-portugal"
+version = "1.0.0"
+edition = "2021"
+description = "Portuguese nationality statistics (INE 2008-2025, Eurostat, IRN), CIPLE A2 exam data and the 2026 citizenship test rules as CSV"
+license = "CC-BY-4.0"
+authors = ["Nesra Vomigarbi"]
+homepage = "https://teste-de-cidadania.com/"
+repository = "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026"
+documentation = "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026#readme"
+readme = "README.md"
+keywords = ["portugal", "citizenship", "naturalisation", "dataset", "statistics"]
+categories = ["science"]
+include = ["src/**", "data/*.csv", "README.md", "LICENSE", "CITATION.cff", "Cargo.toml"]
+
+[dependencies]

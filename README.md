@@ -6,6 +6,7 @@ Interactive practice tool built on this dataset: [Teste de Cidadania](https://te
 
 **Version 1.0.0 · Data checked on 7 December 2026 · License: CC BY 4.0**
 **Author:** Nesra Vomigarbi, Teste de Cidadania ([teste-de-cidadania.com](https://teste-de-cidadania.com/))
+**DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002331.svg)](https://doi.org/10.5281/zenodo.25002331) [10.5281/zenodo.25002331](https://doi.org/10.5281/zenodo.25002331) (all versions: [10.5281/zenodo.25002330](https://doi.org/10.5281/zenodo.25002330)) · Zenodo record: https://zenodo.org/records/25002331
 *Portuguese title: Teste de cidadania e nacionalidade portuguesa: aquisições da nacionalidade (INE 2008–2025), pedidos ao IRN 2020–2025 e regras da Lei da Nacionalidade de 2026*
 
 Teste de Cidadania is an independent exam-preparation site. It is not a government service and does not speak for AIMA, the IRN, INE, the DGPJ, CAPLE or any Portuguese authority.
@@ -107,6 +108,7 @@ Full list with terms of use: `data/fontes.csv`.
 
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/teste-de-cidadania-portugal-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/portugal-citizenship-and-naturalisation-2008-2026)
+- [Zenodo (DOI 10.5281/zenodo.25002331)](https://doi.org/10.5281/zenodo.25002331)
 - [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/teste-cidadania-pt-2026)
 - [PyPI](https://pypi.org/project/teste-de-cidadania-portugal/)
 - [crates.io](https://crates.io/crates/teste-de-cidadania-portugal)
@@ -135,7 +137,7 @@ The compilation, reshaping and derived values are released under **CC BY 4.0** (
 - INE data: reuse with citation of the source (Fonte: INE). Eurostat data: CC BY 4.0. DGPJ and IRN figures are public statistics quoted with their source.
 - Laws and court rulings are not protected by copyright in Portugal (Código do Direito de Autor, art. 7.º).
 
-> Vomigarbi, N. (2026). Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Portuguese Nationality 2008–2025, IRN Applications 2020–2025 and the 2026 Nationality Law Rules (Version 1.0.0) [Data set]. https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026
+> Vomigarbi, N. (2026). Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Portuguese Nationality 2008–2025, IRN Applications 2020–2025 and the 2026 Nationality Law Rules (Version 1.0.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002331
 
 
 Interactive practice tool built on this dataset: [Teste de Cidadania](https://teste-de-cidadania.com/)

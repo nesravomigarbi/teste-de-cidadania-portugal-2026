@@ -16,7 +16,7 @@ TITLE = 'Portuguese Citizenship Test and Naturalisation: INE Acquisitions of Por
 TITLE_PT = 'Teste de cidadania e nacionalidade portuguesa: aquisições da nacionalidade (INE 2008–2025), pedidos ao IRN 2020–2025 e regras da Lei da Nacionalidade de 2026'
 CTA_EN = f'Interactive practice tool built on this dataset: [{BRAND}]({SITE})'
 CTA_PT = f'Ferramenta interativa de treino baseada nestes dados: [{BRAND}]({SITE})'
-CITATION_TXT = f'Vomigarbi, N. (2026). {TITLE} (Version {VERSION}) [Data set]. {REPO}'
+CITATION_TXT = f'Vomigarbi, N. (2026). {TITLE} (Version {VERSION}) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25002331'
 RELATED = [SITE + p for p in ['simulado/', 'como-funciona-o-teste/', 'quem-tem-de-fazer-o-teste/', 'quando-comeca-o-teste/',
            'nova-lei-da-nacionalidade/', 'lei-da-nacionalidade/', 'nacionalidade-portuguesa/', 'ciple/', 'certificado-a2-nacionalidade/']] + [SITE_EN, SITE_EN + 'practice/']
 ALSO = D('_internal', 'also_available_on.md')
@@ -83,6 +83,7 @@ README = f'''# {TITLE}
 
 **Version {VERSION} · Data checked on 7 December 2026 · License: CC BY 4.0**
 **Author:** Nesra Vomigarbi, {BRAND} ([teste-de-cidadania.com]({SITE}))
+**DOI:** [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25002331.svg)](https://doi.org/10.5281/zenodo.25002331) [10.5281/zenodo.25002331](https://doi.org/10.5281/zenodo.25002331) (all versions: [10.5281/zenodo.25002330](https://doi.org/10.5281/zenodo.25002330)) · Zenodo record: https://zenodo.org/records/25002331
 *Portuguese title: {TITLE_PT}*
 
 {DISCLAIMER}
@@ -207,6 +208,11 @@ authors:
 type: dataset
 version: {VERSION}
 date-released: "{CHECKED}"
+doi: 10.5281/zenodo.25002331
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25002331
+    description: "Zenodo"
 license: CC-BY-4.0
 url: "{SITE}"
 repository-code: "{REPO}"

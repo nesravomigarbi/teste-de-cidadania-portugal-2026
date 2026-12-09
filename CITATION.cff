@@ -8,6 +8,11 @@ authors:
 type: dataset
 version: 1.0.0
 date-released: "2026-12-07"
+doi: 10.5281/zenodo.25002331
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25002331
+    description: "Zenodo"
 license: CC-BY-4.0
 url: "https://teste-de-cidadania.com/"
 repository-code: "https://github.com/nesravomigarbi/teste-de-cidadania-portugal-2026"

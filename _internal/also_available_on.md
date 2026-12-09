@@ -2,6 +2,7 @@
 
 - [Hugging Face](https://huggingface.co/datasets/examen-civique-test/teste-de-cidadania-portugal-2026)
 - [Kaggle](https://www.kaggle.com/datasets/nesravomigarbi/portugal-citizenship-and-naturalisation-2008-2026)
+- [Zenodo (DOI 10.5281/zenodo.25002331)](https://doi.org/10.5281/zenodo.25002331)
 - [DoltHub](https://www.dolthub.com/repositories/examen-civique-test/teste-cidadania-pt-2026)
 - [PyPI](https://pypi.org/project/teste-de-cidadania-portugal/)
 - [crates.io](https://crates.io/crates/teste-de-cidadania-portugal)
